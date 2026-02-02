@@ -53,9 +53,9 @@ function App() {
         b24Ref.current = b24;
 
         const companies = await loadCompanyList(b24);
-        $logger.info('Companies loaded successfully', companies);
+        $logger.notice('Companies loaded successfully', { companies });
       } catch (error) {
-        $logger.error('Some problems', error as Error);
+        $logger.error('Some problems', { error });
       }
     }
 
